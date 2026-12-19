@@ -1,0 +1,56 @@
+# Visual Studio / build output
+.vs/
+*.vsidx
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.user
+Debug/
+Release/
+x64/
+bin/
+obj/
+
+# Old course folders
+1 Classes & Objects/
+course 03/
+course 10/
+course 11/
+course 12/
+course 13/
+course 14/
+course 15/
+course 16/
+course 18/
+course 5/
+course 6/
+course 7/
+course 8/
+course 9/
+
+# Root-level files
+Clients.txt
+CppProperties.json
+Currencies.txt
+Images/
+LoginRegister.txt
+MyLib.h
+ProgrammingAdvices - RoadMap.png
+TransferLog.txt
+Users.txt
+cls*.h
+cppLearn.cpp
+
+# Course 17 extras
+course 17/*.pdf
+course 17/*.bak
+course 17/car-database-ymm-ultimate_v4_3/
+course 17/Problems/ex1-CreateMasterView.sql
+
+# Course 19 extras
+course 19/DVLD - Project 1 - Requirements v1.docx.pdf
+course 19/DVLD Project.drawio
+course 19/Icons/
+course 19/MyFirstUserControlProject/
