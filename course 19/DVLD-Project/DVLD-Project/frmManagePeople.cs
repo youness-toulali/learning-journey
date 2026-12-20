@@ -11,9 +11,9 @@ using System.Windows.Forms;
 
 namespace DVLD_Project
 {
-    public partial class frmListPeople : Form
+    public partial class frmManagePeople : Form
     {
-        public frmListPeople()
+        public frmManagePeople()
         {
             InitializeComponent();
         }
@@ -21,6 +21,7 @@ namespace DVLD_Project
         private void frmListPeople_Load(object sender, EventArgs e)
         {
             dgvPeople.DataSource = clsDVLD_Business.GetAllPeople();
+            dgvPeople.ContextMenuStrip = cmsManagePeople;
         }
 
         private void btnCloseListPeople_Click(object sender, EventArgs e)
