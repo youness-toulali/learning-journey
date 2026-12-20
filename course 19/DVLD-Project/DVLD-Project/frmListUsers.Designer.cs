@@ -74,7 +74,7 @@
             // 
             // PersonInfoToolStripMenuItem
             // 
-            this.PersonInfoToolStripMenuItem.Image = global::DVLD_Project.Properties.Resources.info;
+            //this.PersonInfoToolStripMenuItem.Image = global::DVLD_Project.Properties.Resources.info;
             this.PersonInfoToolStripMenuItem.Name = "PersonInfoToolStripMenuItem";
             this.PersonInfoToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
             this.PersonInfoToolStripMenuItem.Text = "Person Info";
@@ -85,14 +85,14 @@
             this.AddUserToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.FromPeopleToolStripMenuItem,
             this.NewPersonToolStripMenuItem});
-            this.AddUserToolStripMenuItem.Image = global::DVLD_Project.Properties.Resources.add;
+           // this.AddUserToolStripMenuItem.Image = global::DVLD_Project.Properties.Resources.add;
             this.AddUserToolStripMenuItem.Name = "AddUserToolStripMenuItem";
             this.AddUserToolStripMenuItem.Size = new System.Drawing.Size(248, 32);
             this.AddUserToolStripMenuItem.Text = "Add User";
             // 
             // FromPeopleToolStripMenuItem
             // 
-            this.FromPeopleToolStripMenuItem.Image = global::DVLD_Project.Properties.Resources.human_resources;
+           // this.FromPeopleToolStripMenuItem.Image = global::DVLD_Project.Properties.Resources.human_resources;
             this.FromPeopleToolStripMenuItem.Name = "FromPeopleToolStripMenuItem";
             this.FromPeopleToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
             this.FromPeopleToolStripMenuItem.Text = "From People";
@@ -100,7 +100,7 @@
             // 
             // NewPersonToolStripMenuItem
             // 
-            this.NewPersonToolStripMenuItem.Image = global::DVLD_Project.Properties.Resources.add;
+            //this.NewPersonToolStripMenuItem.Image = global::DVLD_Project.Properties.Resources.add;
             this.NewPersonToolStripMenuItem.Name = "NewPersonToolStripMenuItem";
             this.NewPersonToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
             this.NewPersonToolStripMenuItem.Text = "New Person";

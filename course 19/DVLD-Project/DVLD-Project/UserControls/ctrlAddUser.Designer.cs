@@ -102,6 +102,7 @@
             this.Controls.Add(this.label1);
             this.Name = "ctrlAddUser";
             this.Size = new System.Drawing.Size(318, 169);
+           // this.Load += new System.EventHandler(this.ctrlAddUser_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

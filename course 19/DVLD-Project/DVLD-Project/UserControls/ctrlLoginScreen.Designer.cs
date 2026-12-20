@@ -122,11 +122,10 @@
             this.btnLogin.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.btnLogin.Cursor = System.Windows.Forms.Cursors.Default;
             this.btnLogin.ForeColor = System.Drawing.SystemColors.WindowText;
-            this.btnLogin.Image = global::DVLD_Project.Properties.Resources.login1;
             this.btnLogin.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnLogin.Location = new System.Drawing.Point(715, 316);
             this.btnLogin.Name = "btnLogin";
-            this.btnLogin.Size = new System.Drawing.Size(90, 38);
+            this.btnLogin.Size = new System.Drawing.Size(58, 30);
             this.btnLogin.TabIndex = 10;
             this.btnLogin.Text = "Login";
             this.btnLogin.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -137,7 +136,7 @@
             // pictureBox2
             // 
             this.pictureBox2.BackColor = System.Drawing.SystemColors.ControlLightLight;
-            this.pictureBox2.Image = global::DVLD_Project.Properties.Resources.password1;
+            this.pictureBox2.Image = global::DVLD_Project.Properties.Resources.Password_32;
             this.pictureBox2.Location = new System.Drawing.Point(585, 229);
             this.pictureBox2.Name = "pictureBox2";
             this.pictureBox2.Size = new System.Drawing.Size(27, 26);
@@ -150,7 +149,7 @@
             // 
             this.pictureBox1.BackColor = System.Drawing.SystemColors.ControlLightLight;
             this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox1.Image = global::DVLD_Project.Properties.Resources.user2;
+            this.pictureBox1.Image = global::DVLD_Project.Properties.Resources.User_32__2;
             this.pictureBox1.Location = new System.Drawing.Point(585, 182);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(27, 26);
@@ -175,6 +174,7 @@
             this.pbLoginScreen.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pbLoginScreen.BackgroundImage")));
             this.pbLoginScreen.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.pbLoginScreen.Dock = System.Windows.Forms.DockStyle.Left;
+            this.pbLoginScreen.Image = global::DVLD_Project.Properties.Resources.DVLDLoginScreen;
             this.pbLoginScreen.InitialImage = null;
             this.pbLoginScreen.Location = new System.Drawing.Point(0, 0);
             this.pbLoginScreen.Name = "pbLoginScreen";

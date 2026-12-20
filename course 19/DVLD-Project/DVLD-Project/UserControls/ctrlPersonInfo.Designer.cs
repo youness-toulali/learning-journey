@@ -224,7 +224,7 @@
             // 
             // pbImagePath
             // 
-            this.pbImagePath.Image = global::DVLD_Project.Properties.Resources.personal_photo1;
+           // this.pbImagePath.Image = global::DVLD_Project.Properties.Resources.personal_photo1;
             this.pbImagePath.Location = new System.Drawing.Point(556, 3);
             this.pbImagePath.Name = "pbImagePath";
             this.pbImagePath.Size = new System.Drawing.Size(224, 216);

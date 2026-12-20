@@ -27,5 +27,11 @@ namespace DVLD_Project
         {
             this.Close();
         }
+
+        private void btnAddNewPerson_ManagePeople_Click(object sender, EventArgs e)
+        {
+            frmAddOrUpdatePersonInfo frm = new frmAddOrUpdatePersonInfo();
+            frm.ShowDialog();
+        }
     }
 }

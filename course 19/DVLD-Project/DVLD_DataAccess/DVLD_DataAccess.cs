@@ -313,5 +313,31 @@ namespace DVLD_DataAccess
             
             return UserAdded;
         }
+        static public bool isNationalNoExist(string NationalNo)
+        {
+            SqlConnection connection = new SqlConnection(clsDataAccessSettings.connectionString);
+            string query = "select 2 from People where NationalNo = @NationalNo";
+            SqlCommand command = new SqlCommand(query, connection);
+            command.Parameters.AddWithValue("@NationalNo", NationalNo);
+            bool nationalNoExist = false;
+            try
+            {
+                connection.Open();
+                object obj = command.ExecuteScalar();
+                if (obj != null)
+                {
+                    nationalNoExist = true;
+                }
+            }
+            catch (Exception)
+            {
+                //nationalNoExist=false;
+            }
+            finally
+            {
+                connection.Close();
+            }
+            return nationalNoExist;
+        }
     }
 }

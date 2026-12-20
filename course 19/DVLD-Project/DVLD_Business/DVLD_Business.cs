@@ -121,5 +121,9 @@ namespace DVLD_Business
 
             return clsDVLD_DataAccess.AddUser(UserInfo_Data);
         }
+        static public bool isNationalNumberExist(string NationalNumber)
+        {
+            return clsDVLD_DataAccess.isNationalNoExist(NationalNumber);
+        }
     }
 }

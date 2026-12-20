@@ -46,6 +46,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="frmAddOrUpdatePersonInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAddOrUpdatePersonInfo.Designer.cs">
+      <DependentUpon>frmAddOrUpdatePersonInfo.cs</DependentUpon>
+    </Compile>
     <Compile Include="frmAddUser.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -57,6 +63,17 @@
     </Compile>
     <Compile Include="frmPersonInfo.Designer.cs">
       <DependentUpon>frmPersonInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\ctrlAddOrEditPersonInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\ctrlAddOrEditPersonInfo.Designer.cs">
+      <DependentUpon>ctrlAddOrEditPersonInfo.cs</DependentUpon>
     </Compile>
     <Compile Include="UserControls\ctrlAddUser.cs">
       <SubType>UserControl</SubType>
@@ -102,6 +119,9 @@
     <Compile Include="UserControls\ctrlLoginScreen.Designer.cs">
       <DependentUpon>ctrlLoginScreen.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="frmAddOrUpdatePersonInfo.resx">
+      <DependentUpon>frmAddOrUpdatePersonInfo.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmAddUser.resx">
       <DependentUpon>frmAddUser.cs</DependentUpon>
     </EmbeddedResource>
@@ -122,14 +142,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
-      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
       <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
-    <Compile Include="Properties\Resources.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DependentUpon>Resources.resx</DependentUpon>
-      <DesignTime>True</DesignTime>
-    </Compile>
+    <EmbeddedResource Include="UserControls\ctrlAddOrEditPersonInfo.resx">
+      <DependentUpon>ctrlAddOrEditPersonInfo.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="UserControls\ctrlAddUser.resx">
       <DependentUpon>ctrlAddUser.cs</DependentUpon>
     </EmbeddedResource>
@@ -184,9 +202,6 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\icons8-user-96.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\user2.png" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\password1.png" />

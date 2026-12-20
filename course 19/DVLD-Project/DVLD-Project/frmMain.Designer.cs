@@ -30,11 +30,13 @@
         {
             this.lblLoginUsername = new System.Windows.Forms.Label();
             this.menuStripMain = new System.Windows.Forms.MenuStrip();
+            this.applicationsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.peopleToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.listPeopleToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.driversToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.usersToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuListUsers = new System.Windows.Forms.ToolStripMenuItem();
             this.option2ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.accountSettingsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStripMain.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -57,8 +59,11 @@
             this.menuStripMain.GripMargin = new System.Windows.Forms.Padding(2, 2, 0, 2);
             this.menuStripMain.ImageScalingSize = new System.Drawing.Size(24, 24);
             this.menuStripMain.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.applicationsToolStripMenuItem,
             this.peopleToolStripMenuItem,
-            this.usersToolStripMenuItem});
+            this.driversToolStripMenuItem,
+            this.usersToolStripMenuItem,
+            this.accountSettingsToolStripMenuItem});
             this.menuStripMain.Location = new System.Drawing.Point(0, 0);
             this.menuStripMain.Name = "menuStripMain";
             this.menuStripMain.RenderMode = System.Windows.Forms.ToolStripRenderMode.Professional;
@@ -66,22 +71,27 @@
             this.menuStripMain.TabIndex = 3;
             this.menuStripMain.Text = "menuStripMain";
             // 
+            // applicationsToolStripMenuItem
+            // 
+            this.applicationsToolStripMenuItem.Image = global::DVLD_Project.Properties.Resources.Applications_64;
+            this.applicationsToolStripMenuItem.Name = "applicationsToolStripMenuItem";
+            this.applicationsToolStripMenuItem.Size = new System.Drawing.Size(150, 29);
+            this.applicationsToolStripMenuItem.Text = "Applications";
+            // 
             // peopleToolStripMenuItem
             // 
-            this.peopleToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.listPeopleToolStripMenuItem});
-            this.peopleToolStripMenuItem.Image = global::DVLD_Project.Properties.Resources.human_resources;
+            this.peopleToolStripMenuItem.Image = global::DVLD_Project.Properties.Resources.People_64;
             this.peopleToolStripMenuItem.Name = "peopleToolStripMenuItem";
             this.peopleToolStripMenuItem.Size = new System.Drawing.Size(105, 29);
             this.peopleToolStripMenuItem.Text = "People";
+            this.peopleToolStripMenuItem.Click += new System.EventHandler(this.peopleToolStripMenuItem_Click);
             // 
-            // listPeopleToolStripMenuItem
+            // driversToolStripMenuItem
             // 
-            this.listPeopleToolStripMenuItem.Image = global::DVLD_Project.Properties.Resources.list;
-            this.listPeopleToolStripMenuItem.Name = "listPeopleToolStripMenuItem";
-            this.listPeopleToolStripMenuItem.Size = new System.Drawing.Size(198, 34);
-            this.listPeopleToolStripMenuItem.Text = "List People";
-            this.listPeopleToolStripMenuItem.Click += new System.EventHandler(this.listPeopleToolStripMenuItem_Click);
+            this.driversToolStripMenuItem.Image = global::DVLD_Project.Properties.Resources.Drivers_64;
+            this.driversToolStripMenuItem.Name = "driversToolStripMenuItem";
+            this.driversToolStripMenuItem.Size = new System.Drawing.Size(107, 29);
+            this.driversToolStripMenuItem.Text = "Drivers";
             // 
             // usersToolStripMenuItem
             // 
@@ -89,25 +99,32 @@
             this.usersToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.menuListUsers,
             this.option2ToolStripMenuItem});
-            this.usersToolStripMenuItem.Image = global::DVLD_Project.Properties.Resources.group1;
+            this.usersToolStripMenuItem.Image = global::DVLD_Project.Properties.Resources.Users_2_64;
             this.usersToolStripMenuItem.Name = "usersToolStripMenuItem";
             this.usersToolStripMenuItem.Size = new System.Drawing.Size(95, 29);
             this.usersToolStripMenuItem.Text = "Users";
+            this.usersToolStripMenuItem.Click += new System.EventHandler(this.usersToolStripMenuItem_Click);
             // 
             // menuListUsers
             // 
             this.menuListUsers.BackColor = System.Drawing.SystemColors.Control;
-            this.menuListUsers.Image = global::DVLD_Project.Properties.Resources.list;
             this.menuListUsers.Name = "menuListUsers";
-            this.menuListUsers.Size = new System.Drawing.Size(188, 34);
+            this.menuListUsers.Size = new System.Drawing.Size(270, 34);
             this.menuListUsers.Text = "List Users";
             this.menuListUsers.Click += new System.EventHandler(this.menuListUsers_Click);
             // 
             // option2ToolStripMenuItem
             // 
             this.option2ToolStripMenuItem.Name = "option2ToolStripMenuItem";
-            this.option2ToolStripMenuItem.Size = new System.Drawing.Size(188, 34);
+            this.option2ToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
             this.option2ToolStripMenuItem.Text = "option2";
+            // 
+            // accountSettingsToolStripMenuItem
+            // 
+            this.accountSettingsToolStripMenuItem.Image = global::DVLD_Project.Properties.Resources.account_settings_64;
+            this.accountSettingsToolStripMenuItem.Name = "accountSettingsToolStripMenuItem";
+            this.accountSettingsToolStripMenuItem.Size = new System.Drawing.Size(186, 29);
+            this.accountSettingsToolStripMenuItem.Text = "Account Settings";
             // 
             // frmMain
             // 
@@ -139,6 +156,8 @@
         private System.Windows.Forms.ToolStripMenuItem menuListUsers;
         private System.Windows.Forms.ToolStripMenuItem option2ToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem peopleToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem listPeopleToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem applicationsToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem driversToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem accountSettingsToolStripMenuItem;
     }
 }
