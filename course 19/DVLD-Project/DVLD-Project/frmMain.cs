@@ -40,7 +40,7 @@ namespace DVLD_Project
 
         private void listPeopleToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            frmListPeople frm = new frmListPeople();
+            frmManagePeople frm = new frmManagePeople();
             frm.ShowDialog();
         }
 
@@ -51,7 +51,7 @@ namespace DVLD_Project
 
         private void peopleToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            frmListPeople frm = new frmListPeople();
+            frmManagePeople frm = new frmManagePeople();
             frm.ShowDialog();
         }
     }
