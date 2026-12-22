@@ -39,18 +39,18 @@ namespace DVLD_Project
             }
             else
             {
-                MessageBox.Show("User not found");
+                MessageBox.Show("User not found","",MessageBoxButtons.OK,MessageBoxIcon.Error);
                 return;
             }
             frmMain frm = new frmMain(clsDVLD_Business1.CurrentUserInfo);
             
             frm.ShowDialog();
-            //this.Close();
         }
 
         private void frmLoginScreen_Load(object sender, EventArgs e)
         {
-
+            ctrlLoginScreen1.Username = "user4";
+            ctrlLoginScreen1.Password = "1234";
         }
     }
 }
